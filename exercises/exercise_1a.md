@@ -45,7 +45,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-21-openjdk-amd64/lib:/
 
 ## Tasks
 
-- Load [the `multi_component.ply` mesh](../meshes/multi_component_mesh.ply)
+- Load [the `multi_component.ply` mesh](https://github.com/marip8/noether_roscon_2024/blob/main/meshes/multi_component_mesh.ply)
 - Create a raster tool path over the whole mesh
 - Create a raster tool path over each individual component of the mesh
 - Create a raster tool path over each individual component of the mesh, where the tool paths are generated on a plane rather than the mesh surface
