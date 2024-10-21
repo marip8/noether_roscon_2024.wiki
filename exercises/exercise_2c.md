@@ -13,6 +13,7 @@ The results should look like the images below:
 ## Tasks
 - Complete the lines marked `TODO` in the [header files](https://github.com/marip8/noether_roscon_2024/blob/main/include/noether_roscon_2024/exercise_2c) and [source files](../src/exercise_2c)
 - Uncomment the lines adding this plugin in the [plugin source file](https://github.com/marip8/noether_roscon_2024/blob/main/src/plugins.cpp)
+- Uncomment [these lines in the `CMakeLists.txt` file](https://github.com/marip8/noether_roscon_2024/blob/main/CMakeLists.txt#L19-L20) to make sure these new classes get built 
 - Compile
 - Test by using this tool path planner with the cylinder extraction mesh modifier and camera standoff tool path modifier using [this mesh](https://github.com/marip8/noether_roscon_2024/blob/main/meshes/cylinder.ply)
 
