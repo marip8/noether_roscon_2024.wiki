@@ -3,9 +3,9 @@
 Experiment with the GUI provided in `noether`.
 Your efforts should utimately produce output tool paths that look something like the images below:
 
-![Exercise 1a Image 1](/exercise_1a_1.png)
+![Exercise 1a Image 1](https://github.com/marip8/noether_roscon_2024/blob/main/exercise_1a_1.png)
 
-![Exercise 1a Image 2](/exercise_1a_2.png)
+![Exercise 1a Image 2](https://github.com/marip8/noether_roscon_2024/blob/main/exercise_1a_2.png)
 
 ## Running the GUI
 
@@ -56,5 +56,5 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-21-openjdk-amd64/lib:/
 
 ## Solution
 
-The solution tool path planner configuration file can be found [here](/exercise_1a_solution.yaml).
+The solution tool path planner configuration file can be found [here](https://github.com/marip8/noether_roscon_2024/blob/main/exercise_1a_solution.yaml).
 Load this file into the GUI to see the combination of mesh modifiers, tool path planner, and tool path modifiers used to accomplish the tasks listed above.
